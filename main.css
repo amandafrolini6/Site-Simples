@@ -1,0 +1,92 @@
+body{
+    font-family: monospace;
+}
+
+ul{ /* O elemento de lista não ordenada ul {} é um seletor que seleciona o elemento HTML <ul> ao qual aplicará os estilos.*/
+    /*O que você selecionará é um elemento existente que definimos anteriormente em HTML (<body> e <ul>).*/
+    font-family: helvetica;
+}
+
+body {
+    display: block;
+    margin: 8px;
+}
+
+li {
+    list-style: circle;
+}
+
+.list { /* A lista do seletor de classe tem um prefixo de período */
+    list-style: square;
+}
+
+#msg { /* o seletor de ID é msg e tem um prefixo de sinal de libra*/
+    font-family: monospace;
+}
+
+/* Corrigido: era "light-theme" sem ponto */
+.light-theme {
+    color: #000000;
+    background: #00FF00;
+}
+
+:root { /*O seletor de :root representa o elemento <html> na página HTML.*/
+    --green: #00FF00;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+/* Tema claro */
+.light-theme{
+    --bg: var(--green);
+    --fontColor: var(--black);
+}
+
+/* Tema escuro */
+.dark-theme {
+    --bg: var(--black);
+    --fontColor:var(--green);
+}
+
+*{
+    color: var(--fontColor);
+    font-family: helvetica;
+}
+
+body {
+    background: var(--bg);
+}
+
+.btn {
+    color: var(--btnFontColor);
+    background-color: var(--btnBg);
+}
+
+.btn {
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    color: var(--btnFontColor);
+    background-color: var(--btnBg);
+}
+
+.btn:focus {outline-style: none;}
+
+/* Corrigido: FontColor → fontColor */
+.light-theme {
+    --bg: var(--green);
+    --fontColor:var(--black);
+    --btnBg:var(--black);
+    --btnFontColor:var(--white);
+}
+
+.dark-theme {
+    --bg:var(--black);
+    --fontColor:var(--green);
+    --btnBg: var(--white);
+    --btnFontColor:var(--black);
+}
